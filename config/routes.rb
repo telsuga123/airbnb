@@ -1,5 +1,6 @@
 Rails.application.routes.draw do
   # Home page route
+  get "home/index"
   # Health check endpoint for monitoring
   get "up" => "rails/health#show", as: :rails_health_check
 
